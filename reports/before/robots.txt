@@ -1,0 +1,44 @@
+﻿# Cynbit Technologies - robots.txt
+# https://cynbit.in
+
+User-agent: *
+Allow: /
+Crawl-delay: 1
+Disallow: /api/
+Disallow: /admin/
+Disallow: /portal/
+
+# AI Search Crawlers (GEO Enabled)
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /portal/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /portal/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /portal/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /portal/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /portal/
+
+# Sitemaps & LLM Index
+Sitemap: https://cynbit.in/sitemap.xml
+# llms.txt standard: https://cynbit.in/llms.txt

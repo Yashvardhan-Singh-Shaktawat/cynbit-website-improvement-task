@@ -1,0 +1,167 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "lang": "en",
+    "titleLen": 89,
+    "title": "Cynbit Technologies | AI Automation &amp; Software Solutions Jaipur | Cynbit Technologies",
+    "descLen": 197,
+    "desc": "Cynbit Technologies is a premier software solutions company in Jaipur, Rajasthan. We specialize in AI automation, autonomous agents, and high-performance digital architecture for global businesses.",
+    "canon": "NONE",
+    "ogTitle": "Cynbit Technologies | AI Automation &amp; Software Solutions Jaipur",
+    "ogUrl": "https://cynbit.in",
+    "ogImg": "https://cynbit.in/logo-official.png",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "Architecting the future withAI automation."
+    ]
+  },
+  {
+    "path": "/services",
+    "status": 200,
+    "lang": "en",
+    "titleLen": 71,
+    "title": "AI Automation &amp; Software Development Services | Cynbit Technologies",
+    "descLen": 156,
+    "desc": "Explore Cynbit&#x27;s service ecosystem: Autonomous AI agents, cognitive automation, full-stack software development, cloud architecture, and technical SEO.",
+    "canon": "NONE",
+    "ogTitle": "Cynbit Technologies | AI Automation &amp; Software Solutions Jaipur",
+    "ogUrl": "https://cynbit.in",
+    "ogImg": "https://cynbit.in/logo-official.png",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite",
+      "FAQPage"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "Built for ScaleDesigned for Performance"
+    ]
+  },
+  {
+    "path": "/products",
+    "status": 200,
+    "lang": "en",
+    "titleLen": 88,
+    "title": "Proprietary Software Suite | Cynbit Studio, TenantEase &amp; Revio | Cynbit Technologies",
+    "descLen": 148,
+    "desc": "Explore Cynbit&#x27;s SaaS ecosystem: Cynbit Studio for career growth, TenantEase for property management, and Revio for AI reputation intelligence.",
+    "canon": "NONE",
+    "ogTitle": "Cynbit Technologies | AI Automation &amp; Software Solutions Jaipur",
+    "ogUrl": "https://cynbit.in",
+    "ogImg": "https://cynbit.in/logo-official.png",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite",
+      "SoftwareApplication,SoftwareApplication,SoftwareApplication"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "The Cynbit Product Ecosystem"
+    ]
+  },
+  {
+    "path": "/contact",
+    "status": 200,
+    "lang": "en",
+    "titleLen": 84,
+    "title": "Contact Us | Cynbit Technologies - AI &amp; Software Solutions | Cynbit Technologies",
+    "descLen": 163,
+    "desc": "Get in touch with Cynbit Technologies in Jaipur for expert AI automation, custom software development, and technical consulting. Let&#x27;s architect your success.",
+    "canon": "NONE",
+    "ogTitle": "Cynbit Technologies | AI Automation &amp; Software Solutions Jaipur",
+    "ogUrl": "https://cynbit.in",
+    "ogImg": "https://cynbit.in/logo-official.png",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite",
+      "ContactPage"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "Start Your Next Project With Us"
+    ]
+  },
+  {
+    "path": "/blog",
+    "status": 200,
+    "lang": "en",
+    "titleLen": 64,
+    "title": "Insights &amp; Ideas | Cynbit Technologies | Cynbit Technologies",
+    "descLen": 91,
+    "desc": "Explore our latest thinking on IT strategy, cloud architecture, and digital transformation.",
+    "canon": "NONE",
+    "ogTitle": "Cynbit Technologies | AI Automation &amp; Software Solutions Jaipur",
+    "ogUrl": "https://cynbit.in",
+    "ogImg": "https://cynbit.in/logo-official.png",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "Architecting knowledge."
+    ]
+  },
+  {
+    "path": "/case-studies",
+    "status": 200,
+    "lang": "en",
+    "titleLen": 67,
+    "title": "Cynbit Technologies | AI Automation &amp; Software Solutions Jaipur",
+    "descLen": 197,
+    "desc": "Cynbit Technologies is a premier software solutions company in Jaipur, Rajasthan. We specialize in AI automation, autonomous agents, and high-performance digital architecture for global businesses.",
+    "canon": "NONE",
+    "ogTitle": "Cynbit Technologies | AI Automation &amp; Software Solutions Jaipur",
+    "ogUrl": "https://cynbit.in",
+    "ogImg": "https://cynbit.in/logo-official.png",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "From Challenge toScalable Solutions"
+    ]
+  },
+  {
+    "path": "/bitelevate",
+    "status": 200,
+    "lang": "en",
+    "titleLen": 78,
+    "title": "BitElevate: Remote Internships &amp; Real-World Projects | Cynbit Technologies",
+    "descLen": 254,
+    "desc": "100% Remote software development internship for CSE students, engineering graduates, and BCA/MCA. Build real-world GitHub portfolio projects in Full Stack, Python, and AI with daily pull request reviews, verified certification, and placement preparation.",
+    "canon": "https://cynbit.in/bitelevate",
+    "ogTitle": "BitElevate: Remote Internships &amp; Real-World Projects",
+    "ogUrl": "https://cynbit.in/bitelevate",
+    "ogImg": "https://cynbit.in/images/og-bitelevate.png",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite",
+      "EducationalOccupationalProgram,FAQPage",
+      "BreadcrumbList,Course,JobPosting,FAQPage"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "Stop Watching Tutorials. Start Doing the Work."
+    ]
+  },
+  {
+    "path": "/internship",
+    "status": 200,
+    "lang": "en",
+    "titleLen": 74,
+    "title": "Student Internship Application | Cynbit Technologies | Cynbit Technologies",
+    "descLen": 186,
+    "desc": "Apply for student software engineering internships at Cynbit. Work on production systems in Full Stack, Python Backend, AI &amp; Vector Search, Frontend, QA Automation, and UI/UX Design.",
+    "canon": "https://cynbit.in/internship",
+    "ogTitle": "Cynbit Technologies | AI Automation &amp; Software Solutions Jaipur",
+    "ogUrl": "https://cynbit.in",
+    "ogImg": "https://cynbit.in/logo-official.png",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "Student Internship Application"
+    ]
+  }
+]

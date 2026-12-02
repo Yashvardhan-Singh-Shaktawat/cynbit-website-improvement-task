@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowRight, Sparkles, Cpu, Bot, CheckCircle2 } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 
 export default function HeroSection() {
   function handleStartDiscovery() {
@@ -9,7 +9,7 @@ export default function HeroSection() {
   }
 
   return (
-    <section className="relative pt-32 pb-24 md:pt-40 md:pb-32 px-4 md:px-8 lg:px-12 overflow-hidden bg-surface">
+    <section className="relative pt-6 pb-20 md:pt-8 md:pb-28 px-4 md:px-8 lg:px-12 overflow-hidden bg-surface">
       {/* Background radial gradient blurs matching cynbit.in */}
       <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[140px] -mr-[300px] -mt-[300px] pointer-events-none animate-pulse-slow" />
       <div className="absolute bottom-0 left-0 w-[650px] h-[650px] bg-secondary/5 rounded-full blur-[120px] -ml-[250px] -mb-[250px] pointer-events-none" />
@@ -17,7 +17,7 @@ export default function HeroSection() {
       <div className="max-w-screen-2xl mx-auto grid lg:grid-cols-12 gap-12 lg:gap-16 items-center relative z-10 text-left">
         
         {/* Left Column: Heading and CTAs */}
-        <div className="lg:col-span-7 space-y-8 text-on-surface">
+        <div className="lg:col-span-6 space-y-8 text-on-surface">
           
           {/* Badge */}
           <motion.div
@@ -93,70 +93,22 @@ export default function HeroSection() {
           </motion.div>
         </div>
 
-        {/* Right Column: Cynbit Digital Architecture Visual */}
+        {/* Right Column: Hero Video */}
         <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.2, duration: 0.6 }}
-          className="lg:col-span-5 relative flex items-center justify-center min-h-[460px]"
+          className="lg:col-span-6 relative flex items-center justify-center"
         >
-          <div className="relative w-80 h-80 md:w-96 md:h-96 bg-white/40 backdrop-blur-2xl rounded-full shadow-2xl border border-white/60 flex items-center justify-center">
-            
-            {/* Concentric Orbital Rings */}
-            <div className="absolute inset-5 border border-dashed border-primary/20 rounded-full animate-spin" style={{ animationDuration: '45s' }} />
-            <div className="absolute inset-12 border border-dotted border-secondary/20 rounded-full animate-spin" style={{ animationDuration: '30s', animationDirection: 'reverse' }} />
-            <div className="absolute left-0 right-0 h-0.5 bg-primary/20 blur-sm" />
-
-            {/* Central Icon */}
-            <div className="w-24 h-24 rounded-3xl bg-primary/10 border border-primary/20 flex items-center justify-center shadow-inner">
-              <Bot className="text-primary w-12 h-12" />
-            </div>
-
-            {/* Floating Card 1: Automation Progress */}
-            <motion.div
-              animate={{ y: [0, -6, 0] }}
-              transition={{ repeat: Infinity, duration: 4, ease: 'easeInOut' }}
-              className="absolute -top-6 -right-6 md:-right-10 w-48 bg-white/90 backdrop-blur-xl p-4 rounded-2xl border border-white shadow-xl"
-            >
-              <div className="flex items-center gap-2.5 mb-2.5">
-                <div className="w-7 h-7 rounded-full bg-primary flex items-center justify-center text-white">
-                  <Sparkles size={14} />
-                </div>
-                <span className="text-[10px] font-black uppercase tracking-wider text-primary">
-                  AI Automation
-                </span>
-              </div>
-              <div className="space-y-1.5">
-                <div className="h-2 w-full bg-primary/10 rounded-full overflow-hidden">
-                  <div className="h-full bg-primary rounded-full w-[95%]" />
-                </div>
-                <div className="flex justify-between text-[9px] font-bold text-on-surface-variant">
-                  <span>Task Velocity</span>
-                  <span>95%</span>
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Floating Card 2: Systems Live */}
-            <motion.div
-              animate={{ y: [0, 6, 0] }}
-              transition={{ repeat: Infinity, duration: 5, ease: 'easeInOut', delay: 1 }}
-              className="absolute -bottom-6 -left-6 md:-left-10 w-44 bg-white/90 backdrop-blur-xl p-3.5 rounded-2xl border border-white shadow-xl flex items-center gap-3"
-            >
-              <div className="w-9 h-9 rounded-xl bg-tertiary-fixed flex items-center justify-center shrink-0 text-on-tertiary-fixed">
-                <Cpu size={18} />
-              </div>
-              <div>
-                <p className="text-[9px] font-bold uppercase tracking-wider text-on-surface-variant">
-                  Architecture
-                </p>
-                <div className="flex items-center gap-1 text-[11px] font-bold text-primary">
-                  <CheckCircle2 size={12} className="text-primary" />
-                  Systems Online
-                </div>
-              </div>
-            </motion.div>
-
+          <div className="relative w-full max-w-[780px] lg:scale-110">
+            <video
+              src="/videos/hero-video.mp4"
+              autoPlay
+              loop
+              muted
+              playsInline
+              className="w-full h-auto block object-cover mix-blend-multiply [mask-image:radial-gradient(ellipse_at_center,black_70%,transparent_100%)]"
+            />
           </div>
         </motion.div>
 

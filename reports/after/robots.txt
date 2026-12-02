@@ -1,0 +1,18 @@
+﻿User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /portal/
+
+User-Agent: GPTBot
+User-Agent: ClaudeBot
+User-Agent: PerplexityBot
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /portal/
+
+Host: https://cynbit.in
+Sitemap: https://cynbit.in/sitemap.xml

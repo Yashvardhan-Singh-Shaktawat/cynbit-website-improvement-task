@@ -1,0 +1,44 @@
+﻿[200] http://localhost:3001/
+[200] http://localhost:3001/logo.svg
+[200] http://localhost:3001/_next/static/css/aa757f666d3d9d79.css
+[200] http://localhost:3001/_next/static/chunks/webpack-1714eacb234665ed.js
+[200] http://localhost:3001/_next/static/chunks/fd9d1056-00bb33a35b5f8051.js
+[200] http://localhost:3001/_next/static/chunks/23-68b493f91180a142.js
+[200] http://localhost:3001/_next/static/chunks/main-app-137df79683c6b2c6.js
+[200] http://localhost:3001/_next/static/chunks/395-de6f9285d0e67943.js
+[200] http://localhost:3001/_next/static/chunks/816-7ebe12a2b06a0cf3.js
+[200] http://localhost:3001/_next/static/chunks/390-7417370b9909a876.js
+[200] http://localhost:3001/_next/static/chunks/app/page-f426165fd45a96d9.js
+[200] http://localhost:3001/services
+[200] http://localhost:3001/products
+[200] http://localhost:3001/case-studies
+[200] http://localhost:3001/bitelevate
+[200] http://localhost:3001/contact
+[200] http://localhost:3001/favicon.svg
+[200] http://localhost:3001/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js
+[200] http://localhost:3001/videos/hero-video.mp4
+[200] http://localhost:3001/blog
+[200] http://localhost:3001/terms
+[200] http://localhost:3001/privacy
+  [200] http://localhost:3001/
+  [200] http://localhost:3001/logo.svg
+  [200] http://localhost:3001/_next/static/css/aa757f666d3d9d79.css
+  [200] http://localhost:3001/_next/static/chunks/webpack-1714eacb234665ed.js
+  [200] http://localhost:3001/_next/static/chunks/fd9d1056-00bb33a35b5f8051.js
+  [200] http://localhost:3001/_next/static/chunks/23-68b493f91180a142.js
+  [200] http://localhost:3001/_next/static/chunks/main-app-137df79683c6b2c6.js
+  [200] http://localhost:3001/_next/static/chunks/395-de6f9285d0e67943.js
+  [200] http://localhost:3001/_next/static/chunks/816-7ebe12a2b06a0cf3.js
+  [200] http://localhost:3001/_next/static/chunks/390-7417370b9909a876.js
+  [200] http://localhost:3001/_next/static/chunks/app/page-f426165fd45a96d9.js
+  [200] http://localhost:3001/services
+  [200] http://localhost:3001/products
+  [200] http://localhost:3001/case-studies
+  [200] http://localhost:3001/bitelevate
+  [200] http://localhost:3001/contact
+  [200] http://localhost:3001/favicon.svg
+  [200] http://localhost:3001/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js
+  [200] http://localhost:3001/videos/hero-video.mp4
+  [200] http://localhost:3001/blog
+  [200] http://localhost:3001/terms
+  [200] http://localhost:3001/privacy

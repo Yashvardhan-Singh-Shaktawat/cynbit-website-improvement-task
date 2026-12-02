@@ -1,0 +1,160 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "lang": "en-IN",
+    "titleLen": 67,
+    "title": "AI Automation &amp; Software Solutions Jaipur | Cynbit Technologies",
+    "descLen": 118,
+    "canon": "https://cynbit.in",
+    "ogTitle": "AI Automation &amp; Software Solutions Jaipur | Cynbit Technologies",
+    "ogUrl": "https://cynbit.in",
+    "ogImg": "https://cynbit.in/opengraph-image?314e5cf8e34a54e1",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "Architecting the future with AI automation."
+    ]
+  },
+  {
+    "path": "/services",
+    "status": 200,
+    "lang": "en-IN",
+    "titleLen": 71,
+    "title": "AI Automation &amp; Software Development Services | Cynbit Technologies",
+    "descLen": 113,
+    "canon": "https://cynbit.in/services",
+    "ogTitle": "AI Automation &amp; Software Development Services | Cynbit Technologies",
+    "ogUrl": "https://cynbit.in/services",
+    "ogImg": "https://cynbit.in/opengraph-image",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite",
+      "unknown"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "Built for Scale. Designed for Performance."
+    ]
+  },
+  {
+    "path": "/products",
+    "status": 200,
+    "lang": "en-IN",
+    "titleLen": 81,
+    "title": "Proprietary Software Suite | Studio, TenantEase &amp; Revio | Cynbit Technologies",
+    "descLen": 121,
+    "canon": "https://cynbit.in/products",
+    "ogTitle": "Proprietary Software Suite | Studio, TenantEase &amp; Revio | Cynbit Technologies",
+    "ogUrl": "https://cynbit.in/products",
+    "ogImg": "https://cynbit.in/opengraph-image",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite",
+      "unknown"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "The Cynbit Product Ecosystem"
+    ]
+  },
+  {
+    "path": "/contact",
+    "status": 200,
+    "lang": "en-IN",
+    "titleLen": 63,
+    "title": "Contact Us — AI &amp; Software Consulting | Cynbit Technologies",
+    "descLen": 108,
+    "canon": "https://cynbit.in/contact",
+    "ogTitle": "Contact Us — AI &amp; Software Consulting | Cynbit Technologies",
+    "ogUrl": "https://cynbit.in/contact",
+    "ogImg": "https://cynbit.in/opengraph-image",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite",
+      "unknown"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "Start Your Next Project With Us"
+    ]
+  },
+  {
+    "path": "/blog",
+    "status": 200,
+    "lang": "en-IN",
+    "titleLen": 63,
+    "title": "Engineering Blog &amp; Technical Insights | Cynbit Technologies",
+    "descLen": 99,
+    "canon": "https://cynbit.in/blog",
+    "ogTitle": "Engineering Blog &amp; Technical Insights | Cynbit Technologies",
+    "ogUrl": "https://cynbit.in/blog",
+    "ogImg": "https://cynbit.in/opengraph-image",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite",
+      "BreadcrumbList"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "Architecting knowledge."
+    ]
+  },
+  {
+    "path": "/case-studies",
+    "status": 200,
+    "lang": "en-IN",
+    "titleLen": 46,
+    "title": "Engineering Case Studies | Cynbit Technologies",
+    "descLen": 116,
+    "canon": "https://cynbit.in/case-studies",
+    "ogTitle": "Engineering Case Studies | Cynbit Technologies",
+    "ogUrl": "https://cynbit.in/case-studies",
+    "ogImg": "https://cynbit.in/opengraph-image",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite",
+      "BreadcrumbList"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "From Challenge to Scalable Solutions."
+    ]
+  },
+  {
+    "path": "/bitelevate",
+    "status": 200,
+    "lang": "en-IN",
+    "titleLen": 61,
+    "title": "BitElevate: Remote Software Internships | Cynbit Technologies",
+    "descLen": 106,
+    "canon": "https://cynbit.in/bitelevate",
+    "ogTitle": "BitElevate: Remote Software Internships | Cynbit Technologies",
+    "ogUrl": "https://cynbit.in/bitelevate",
+    "ogImg": "https://cynbit.in/opengraph-image",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite",
+      "unknown"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "Stop Watching Tutorials. Start Doing the Work."
+    ]
+  },
+  {
+    "path": "/internship",
+    "status": 200,
+    "lang": "en-IN",
+    "titleLen": 52,
+    "title": "Student Internship Application | Cynbit Technologies",
+    "descLen": 113,
+    "canon": "https://cynbit.in/bitelevate",
+    "ogTitle": "Student Internship Application | Cynbit Technologies",
+    "ogUrl": "https://cynbit.in/internship",
+    "ogImg": "https://cynbit.in/opengraph-image",
+    "jsonLd": [
+      "Organization,ProfessionalService,WebSite"
+    ],
+    "h1Count": 1,
+    "h1s": [
+      "Student Internship Application"
+    ]
+  }
+]
